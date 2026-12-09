@@ -1,6 +1,6 @@
 # dsa-cpp
 
-![build](https://github.com/Jay-lang-773333/dsa-cpp/actions/workflows/build.yml/badge.svg)
+![build](https://github.com/Jay-lang-773333/DSA-CODING-BLOCKS-/actions/workflows/build.yml/badge.svg)
 
 My data structures and algorithms practice in C++17, organised by topic and pattern, for software engineering interviews.
 
